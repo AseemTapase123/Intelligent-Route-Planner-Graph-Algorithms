@@ -1,0 +1,12 @@
+{
+  "connections": [
+    {"source": "Tech_Park", "destination": "Subway_Stn", "distance_km": 5},
+    {"source": "Tech_Park", "destination": "Downtown", "distance_km": 14},
+    {"source": "Subway_Stn", "destination": "Medical_Hub", "distance_km": 4},
+    {"source": "Subway_Stn", "destination": "Downtown", "distance_km": 8},
+    {"source": "Medical_Hub", "destination": "Airport", "distance_km": 12},
+    {"source": "Downtown", "destination": "Airport", "distance_km": 6},
+    {"source": "Downtown", "destination": "Residential_Hub", "distance_km": 10},
+    {"source": "Residential_Hub", "destination": "Airport", "distance_km": 5}
+  ]
+}
